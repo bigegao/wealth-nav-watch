@@ -703,24 +703,6 @@
       "notice_url": "https://data.eastmoney.com/notices/detail/601006/AN202607021826663367.html"
     },
     {
-      "code": "601006",
-      "name": "大秦铁路",
-      "report_date": "2025-06-30",
-      "plan_notice_date": "2025-08-29",
-      "notice_date": "2025-10-17",
-      "record_date": "2025-10-23",
-      "ex_date": "2025-10-24",
-      "pretax_per10": 0.8,
-      "bonus_per10": null,
-      "transfer_per10": null,
-      "bonus_it_per10": null,
-      "progress": "实施分配",
-      "profile": "10派0.80元(含税,扣税后0.72元)",
-      "source": "eastmoney",
-      "notice_title": null,
-      "notice_url": null
-    },
-    {
       "code": "600398",
       "name": "海澜之家",
       "report_date": "2026-06-30",
@@ -809,24 +791,6 @@
       "source": "eastmoney",
       "notice_title": "中远海控:中远海控2025年末期权益分派实施公告",
       "notice_url": "https://data.eastmoney.com/notices/detail/601919/AN202606171823637058.html"
-    },
-    {
-      "code": "601919",
-      "name": "中远海控",
-      "report_date": "2025-06-30",
-      "plan_notice_date": "2025-08-29",
-      "notice_date": "2025-10-16",
-      "record_date": "2025-10-23",
-      "ex_date": "2025-10-24",
-      "pretax_per10": 5.6,
-      "bonus_per10": null,
-      "transfer_per10": null,
-      "bonus_it_per10": null,
-      "progress": "实施分配",
-      "profile": "10派5.60元(含税,扣税后5.04元)",
-      "source": "eastmoney",
-      "notice_title": null,
-      "notice_url": null
     },
     {
       "code": "600519",
@@ -1241,24 +1205,6 @@
       "source": "eastmoney",
       "notice_title": "中国平安:中国平安2025年年度权益分派实施公告",
       "notice_url": "https://data.eastmoney.com/notices/detail/601318/AN202606011823126861.html"
-    },
-    {
-      "code": "601318",
-      "name": "中国平安",
-      "report_date": "2025-06-30",
-      "plan_notice_date": "2025-08-27",
-      "notice_date": "2025-10-17",
-      "record_date": "2025-10-23",
-      "ex_date": "2025-10-24",
-      "pretax_per10": 9.5,
-      "bonus_per10": null,
-      "transfer_per10": null,
-      "bonus_it_per10": null,
-      "progress": "实施分配",
-      "profile": "10派9.50元(含税,扣税后8.55元)",
-      "source": "eastmoney",
-      "notice_title": null,
-      "notice_url": null
     },
     {
       "code": "600887",

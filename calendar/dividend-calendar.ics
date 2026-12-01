@@ -9,63 +9,6 @@ X-WR-CALDESC:蓝筹 / 高股息股票的分红日历：股权登记日与
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:dividend-600177-2025-12-31-2026-06-04-2026-06-05@wealth-nav
-DTSTAMP:20260530T000000Z
-DTSTART;VALUE=DATE:20260604
-DTEND;VALUE=DATE:20260605
-SUMMARY:雅戈尔 股权登记日
-DESCRIPTION:600177 雅戈尔\n报告期 2025-12-31\n股权登记日 2026-06
- -04\n除权除息日 2026-06-05\n每 10 股派息 2 元（含税）\n方
- 案进度：实施分配\n方案摘要：10派2.00元(含税\,扣税后1.8
- 0元)\n\n公告：雅戈尔:雅戈尔时尚股份有限公司2025年年度
- 权益分派实施公告\nhttps://data.eastmoney.com/notices/detail/600177
- /AN202605291823017817.html
-CATEGORIES:分红
-URL:https://data.eastmoney.com/notices/detail/600177/AN202605291823017817.h
- tml
-X-WEALTH-CODE:600177
-X-WEALTH-DATE-KIND:股权登记日
-X-WEALTH-PROGRESS:实施分配
-END:VEVENT
-BEGIN:VEVENT
-UID:dividend-600887-2025-12-31-2026-06-04-2026-06-05@wealth-nav
-DTSTAMP:20260529T000000Z
-DTSTART;VALUE=DATE:20260604
-DTEND;VALUE=DATE:20260605
-SUMMARY:伊利股份 股权登记日
-DESCRIPTION:600887 伊利股份\n报告期 2025-12-31\n股权登记日 2026
- -06-04\n除权除息日 2026-06-05\n每 10 股派息 9 元（含税）\n
- 方案进度：实施分配\n方案摘要：10派9.00元(含税\,扣税后
- 8.10元)\n\n公告：伊利股份:内蒙古伊利实业集团股份有限
- 公司2025年年度权益分派实施公告\nhttps://data.eastmoney.com/no
- tices/detail/600887/AN202605281822947781.html
-CATEGORIES:分红
-URL:https://data.eastmoney.com/notices/detail/600887/AN202605281822947781.h
- tml
-X-WEALTH-CODE:600887
-X-WEALTH-DATE-KIND:股权登记日
-X-WEALTH-PROGRESS:实施分配
-END:VEVENT
-BEGIN:VEVENT
-UID:dividend-600941-2025-12-31-2026-06-04-2026-06-05@wealth-nav
-DTSTAMP:20260529T000000Z
-DTSTART;VALUE=DATE:20260604
-DTEND;VALUE=DATE:20260605
-SUMMARY:中国移动 股权登记日
-DESCRIPTION:600941 中国移动\n报告期 2025-12-31\n股权登记日 2026
- -06-04\n除权除息日 2026-06-05\n每 10 股派息 22.012 元（含税
- ）\n方案进度：实施分配\n方案摘要：10派22.012元(含税\,
- 扣税后19.8108元)\n\n公告：中国移动:2025年末期利润分配方
- 案的公告\nhttps://data.eastmoney.com/notices/detail/600941/AN202603261
- 820773198.html
-CATEGORIES:分红
-URL:https://data.eastmoney.com/notices/detail/600941/AN202603261820773198.h
- tml
-X-WEALTH-CODE:600941
-X-WEALTH-DATE-KIND:股权登记日
-X-WEALTH-PROGRESS:实施分配
-END:VEVENT
-BEGIN:VEVENT
 UID:dividend-601318-2025-12-31-2026-06-09-2026-06-10@wealth-nav
 DTSTAMP:20260602T000000Z
 DTSTART;VALUE=DATE:20260609

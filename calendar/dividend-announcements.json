@@ -1,6 +1,36 @@
 {
   "announcements": [
     {
+      "code": "600887",
+      "art_code": "AN202612091832528753",
+      "title": "伊利股份:华泰联合证券有限责任公司关于内蒙古伊利实业集团股份有限公司差异化分红事项的核查意见",
+      "column": "保荐/核查意见",
+      "notice_date": "2026-12-10",
+      "url": "https://data.eastmoney.com/notices/detail/600887/AN202612091832528753.html",
+      "source": "eastmoney_notice",
+      "name": "伊利股份"
+    },
+    {
+      "code": "600887",
+      "art_code": "AN202612091832528751",
+      "title": "伊利股份:内蒙古伊利实业集团股份有限公司关于调整2026年中期利润分配现金分红总额的公告",
+      "column": "分配方案调整",
+      "notice_date": "2026-12-10",
+      "url": "https://data.eastmoney.com/notices/detail/600887/AN202612091832528751.html",
+      "source": "eastmoney_notice",
+      "name": "伊利股份"
+    },
+    {
+      "code": "600887",
+      "art_code": "AN202612091832528754",
+      "title": "伊利股份:内蒙古伊利实业集团股份有限公司2026年中期权益分派实施公告",
+      "column": "分配方案实施",
+      "notice_date": "2026-12-10",
+      "url": "https://data.eastmoney.com/notices/detail/600887/AN202612091832528754.html",
+      "source": "eastmoney_notice",
+      "name": "伊利股份"
+    },
+    {
       "code": "600282",
       "art_code": "AN202612081832486817",
       "title": "南钢股份:南京钢铁股份有限公司2026年临时权益分派实施公告",

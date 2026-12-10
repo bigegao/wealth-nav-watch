@@ -1869,8 +1869,8 @@
       "progress": "实施分配",
       "profile": "10派4.20元(含税,扣税后3.78元)",
       "source": "eastmoney",
-      "notice_title": "伊利股份:内蒙古伊利实业集团股份有限公司关于2026年中期利润分配预案的公告",
-      "notice_url": "https://data.eastmoney.com/notices/detail/600887/AN202610291831182300.html"
+      "notice_title": "伊利股份:内蒙古伊利实业集团股份有限公司2026年中期权益分派实施公告",
+      "notice_url": "https://data.eastmoney.com/notices/detail/600887/AN202612091832528754.html"
     },
     {
       "code": "600887",
@@ -2489,15 +2489,15 @@
       "name": "重庆啤酒",
       "report_date": "2026-06-30",
       "plan_notice_date": "2026-11-17",
-      "notice_date": "2026-11-17",
-      "record_date": null,
-      "ex_date": null,
+      "notice_date": "2026-12-11",
+      "record_date": "2026-12-17",
+      "ex_date": "2026-12-18",
       "pretax_per10": 13,
       "bonus_per10": null,
       "transfer_per10": null,
       "bonus_it_per10": null,
-      "progress": "股东大会决议通过",
-      "profile": "10派13.00元(含税)",
+      "progress": "实施分配",
+      "profile": "10派13.00元(含税,扣税后11.70元)",
       "source": "eastmoney",
       "notice_title": "重庆啤酒:重庆啤酒股份有限公司关于2026年度中期利润分配方案的公告",
       "notice_url": "https://data.eastmoney.com/notices/detail/600132/AN202611161831755641.html"

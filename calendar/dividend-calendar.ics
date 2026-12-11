@@ -1895,6 +1895,37 @@ X-WEALTH-CODE:600887
 X-WEALTH-ART-CODE:AN202612091832528754
 END:VEVENT
 BEGIN:VEVENT
+UID:notice-600132-AN202612101832582026@wealth-nav
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:重庆啤酒 实施公告
+DESCRIPTION:600132 重庆啤酒\n重庆啤酒:重庆啤酒股份有限公
+ 司2026年中期权益分派实施公告\n公告类型：分配方案实
+ 施\nhttps://data.eastmoney.com/notices/detail/600132/AN202612101832582026
+ .html
+CATEGORIES:公告
+URL:https://data.eastmoney.com/notices/detail/600132/AN202612101832582026.h
+ tml
+X-WEALTH-CODE:600132
+X-WEALTH-ART-CODE:AN202612101832582026
+END:VEVENT
+BEGIN:VEVENT
+UID:notice-600519-AN202612111832628858@wealth-nav
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:贵州茅台 实施公告
+DESCRIPTION:600519 贵州茅台\n贵州茅台:贵州茅台2026年中期权
+ 益分派实施公告\n公告类型：分配方案实施\nhttps://data.eas
+ tmoney.com/notices/detail/600519/AN202612111832628858.html
+CATEGORIES:公告
+URL:https://data.eastmoney.com/notices/detail/600519/AN202612111832628858.h
+ tml
+X-WEALTH-CODE:600519
+X-WEALTH-ART-CODE:AN202612111832628858
+END:VEVENT
+BEGIN:VEVENT
 UID:dividend-600887-2026-09-30-2026-12-15-2026-12-16@wealth-nav
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261215
@@ -1922,13 +1953,32 @@ SUMMARY:重庆啤酒 股权登记日
 DESCRIPTION:600132 重庆啤酒\n报告期 2026-06-30\n股权登记日 2026
  -12-17\n除权除息日 2026-12-18\n每 10 股派息 13 元（含税）\n
  方案进度：实施分配\n方案摘要：10派13.00元(含税\,扣税
- 后11.70元)\n\n公告：重庆啤酒:重庆啤酒股份有限公司关于
- 2026年度中期利润分配方案的公告\nhttps://data.eastmoney.com/no
- tices/detail/600132/AN202611161831755641.html
+ 后11.70元)\n\n公告：重庆啤酒:重庆啤酒股份有限公司2026
+ 年中期权益分派实施公告\nhttps://data.eastmoney.com/notices/deta
+ il/600132/AN202612101832582026.html
 CATEGORIES:分红
-URL:https://data.eastmoney.com/notices/detail/600132/AN202611161831755641.h
+URL:https://data.eastmoney.com/notices/detail/600132/AN202612101832582026.h
  tml
 X-WEALTH-CODE:600132
+X-WEALTH-DATE-KIND:股权登记日
+X-WEALTH-PROGRESS:实施分配
+END:VEVENT
+BEGIN:VEVENT
+UID:dividend-600519-2026-09-30-2026-12-17-2026-12-18@wealth-nav
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:贵州茅台 股权登记日
+DESCRIPTION:600519 贵州茅台\n报告期 2026-09-30\n股权登记日 2026
+ -12-17\n除权除息日 2026-12-18\n每 10 股派息 256 元（含税）\n
+ 方案进度：实施分配\n方案摘要：10派256.00元(含税\,扣税
+ 后230.40元)\n\n公告：贵州茅台:贵州茅台2026年中期权益分
+ 派实施公告\nhttps://data.eastmoney.com/notices/detail/600519/AN202612
+ 111832628858.html
+CATEGORIES:分红
+URL:https://data.eastmoney.com/notices/detail/600519/AN202612111832628858.h
+ tml
+X-WEALTH-CODE:600519
 X-WEALTH-DATE-KIND:股权登记日
 X-WEALTH-PROGRESS:实施分配
 END:VEVENT

@@ -1,6 +1,26 @@
 {
   "announcements": [
     {
+      "code": "600519",
+      "art_code": "AN202612111832628858",
+      "title": "贵州茅台:贵州茅台2026年中期权益分派实施公告",
+      "column": "分配方案实施",
+      "notice_date": "2026-12-12",
+      "url": "https://data.eastmoney.com/notices/detail/600519/AN202612111832628858.html",
+      "source": "eastmoney_notice",
+      "name": "贵州茅台"
+    },
+    {
+      "code": "600132",
+      "art_code": "AN202612101832582026",
+      "title": "重庆啤酒:重庆啤酒股份有限公司2026年中期权益分派实施公告",
+      "column": "分配方案实施",
+      "notice_date": "2026-12-11",
+      "url": "https://data.eastmoney.com/notices/detail/600132/AN202612101832582026.html",
+      "source": "eastmoney_notice",
+      "name": "重庆啤酒"
+    },
+    {
       "code": "600887",
       "art_code": "AN202612091832528753",
       "title": "伊利股份:华泰联合证券有限责任公司关于内蒙古伊利实业集团股份有限公司差异化分红事项的核查意见",
@@ -2541,16 +2561,6 @@
       "name": "华润江中"
     },
     {
-      "code": "601919",
-      "art_code": "AN202603191820651976",
-      "title": "中远海控:中远海控2025年末期利润分配方案的公告",
-      "column": "分配预案",
-      "notice_date": "2026-03-20",
-      "url": "https://data.eastmoney.com/notices/detail/601919/AN202603191820651976.html",
-      "source": "eastmoney_notice",
-      "name": "中远海控"
-    },
-    {
       "code": "600660",
       "art_code": "AN202603171820602570",
       "title": "福耀玻璃:福耀玻璃2025年度利润分配方案及提请股东会授权董事局制定2026年中期分红方案的公告",
@@ -2889,26 +2899,6 @@
       "url": "https://data.eastmoney.com/notices/detail/600132/AN202511121780019114.html",
       "source": "eastmoney_notice",
       "name": "重庆啤酒"
-    },
-    {
-      "code": "600519",
-      "art_code": "AN202511051775759374",
-      "title": "贵州茅台:贵州茅台关于2025年中期利润分配方案暨贯彻落实“提质增效重回报”专项行动方案的公告",
-      "column": "分配预案",
-      "notice_date": "2025-11-06",
-      "url": "https://data.eastmoney.com/notices/detail/600519/AN202511051775759374.html",
-      "source": "eastmoney_notice",
-      "name": "贵州茅台"
-    },
-    {
-      "code": "002867",
-      "art_code": "AN202511041775068817",
-      "title": "周大生:2025年半年度权益分派实施公告",
-      "column": "分配方案实施",
-      "notice_date": "2025-11-05",
-      "url": "https://data.eastmoney.com/notices/detail/002867/AN202511041775068817.html",
-      "source": "eastmoney_notice",
-      "name": "周大生"
     }
   ]
 }

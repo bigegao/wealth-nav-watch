@@ -1347,8 +1347,8 @@
       "progress": "实施分配",
       "profile": "10派2.50元(含税,扣税后2.25元)",
       "source": "eastmoney",
-      "notice_title": "周大生:2025年半年度权益分派实施公告",
-      "notice_url": "https://data.eastmoney.com/notices/detail/002867/AN202511041775068817.html"
+      "notice_title": null,
+      "notice_url": null
     },
     {
       "code": "600729",
@@ -1445,18 +1445,18 @@
       "name": "贵州茅台",
       "report_date": "2026-09-30",
       "plan_notice_date": "2026-11-28",
-      "notice_date": "2026-11-28",
-      "record_date": null,
-      "ex_date": null,
+      "notice_date": "2026-12-12",
+      "record_date": "2026-12-17",
+      "ex_date": "2026-12-18",
       "pretax_per10": 256,
       "bonus_per10": null,
       "transfer_per10": null,
       "bonus_it_per10": null,
-      "progress": "董事会决议通过",
-      "profile": "10派256.00元(含税)",
+      "progress": "实施分配",
+      "profile": "10派256.00元(含税,扣税后230.40元)",
       "source": "eastmoney",
-      "notice_title": "贵州茅台:贵州茅台2026年中期利润分配方案公告",
-      "notice_url": "https://data.eastmoney.com/notices/detail/600519/AN202611271832113728.html"
+      "notice_title": "贵州茅台:贵州茅台2026年中期权益分派实施公告",
+      "notice_url": "https://data.eastmoney.com/notices/detail/600519/AN202612111832628858.html"
     },
     {
       "code": "600519",
@@ -2499,8 +2499,8 @@
       "progress": "实施分配",
       "profile": "10派13.00元(含税,扣税后11.70元)",
       "source": "eastmoney",
-      "notice_title": "重庆啤酒:重庆啤酒股份有限公司关于2026年度中期利润分配方案的公告",
-      "notice_url": "https://data.eastmoney.com/notices/detail/600132/AN202611161831755641.html"
+      "notice_title": "重庆啤酒:重庆啤酒股份有限公司2026年中期权益分派实施公告",
+      "notice_url": "https://data.eastmoney.com/notices/detail/600132/AN202612101832582026.html"
     },
     {
       "code": "600132",

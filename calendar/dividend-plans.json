@@ -505,24 +505,6 @@
       "notice_url": "https://data.eastmoney.com/notices/detail/600690/AN202608141827989344.html"
     },
     {
-      "code": "600690",
-      "name": "海尔智家",
-      "report_date": "2025-06-30",
-      "plan_notice_date": "2025-08-29",
-      "notice_date": "2025-11-01",
-      "record_date": "2025-11-06",
-      "ex_date": "2025-11-07",
-      "pretax_per10": 2.692,
-      "bonus_per10": null,
-      "transfer_per10": null,
-      "bonus_it_per10": null,
-      "progress": "实施分配",
-      "profile": "10派2.692元(含税,扣税后2.4228元)",
-      "source": "eastmoney",
-      "notice_title": null,
-      "notice_url": null
-    },
-    {
       "code": "601298",
       "name": "青岛港",
       "report_date": "2026-06-30",

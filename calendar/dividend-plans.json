@@ -1203,8 +1203,8 @@
       "progress": "实施分配",
       "profile": "10派0.80元(含税,扣税后0.72元)",
       "source": "eastmoney",
-      "notice_title": null,
-      "notice_url": null
+      "notice_title": "雅戈尔:雅戈尔时尚股份有限公司2025年第三季度权益分派实施公告",
+      "notice_url": "https://data.eastmoney.com/notices/detail/600177/AN202603201820672386.html"
     },
     {
       "code": "600177",
@@ -1221,8 +1221,8 @@
       "progress": "实施分配",
       "profile": "10派0.80元(含税,扣税后0.72元)",
       "source": "eastmoney",
-      "notice_title": null,
-      "notice_url": null
+      "notice_title": "雅戈尔:雅戈尔时尚股份有限公司2025年半年度权益分派实施公告",
+      "notice_url": "https://data.eastmoney.com/notices/detail/600177/AN202511271789353393.html"
     },
     {
       "code": "601339",
@@ -1601,24 +1601,6 @@
       "source": "eastmoney",
       "notice_title": "中国神华:中国神华2025年度权益分派实施公告",
       "notice_url": "https://data.eastmoney.com/notices/detail/601088/AN202607051826728133.html"
-    },
-    {
-      "code": "601088",
-      "name": "中国神华",
-      "report_date": "2025-06-30",
-      "plan_notice_date": "2025-08-30",
-      "notice_date": "2025-11-04",
-      "record_date": "2025-11-07",
-      "ex_date": "2025-11-10",
-      "pretax_per10": 9.8,
-      "bonus_per10": null,
-      "transfer_per10": null,
-      "bonus_it_per10": null,
-      "progress": "实施分配",
-      "profile": "10派9.80元(含税,扣税后8.82元)",
-      "source": "eastmoney",
-      "notice_title": null,
-      "notice_url": null
     },
     {
       "code": "600938",

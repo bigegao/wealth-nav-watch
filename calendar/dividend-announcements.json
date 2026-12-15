@@ -1,6 +1,16 @@
 {
   "announcements": [
     {
+      "code": "600887",
+      "art_code": "AN202612151832736800",
+      "title": "伊利股份:内蒙古伊利实业集团股份有限公司关于实施2026年中期权益分派后调整回购价格上限的公告",
+      "column": "回购方案修订",
+      "notice_date": "2026-12-16",
+      "url": "https://data.eastmoney.com/notices/detail/600887/AN202612151832736800.html",
+      "source": "eastmoney_notice",
+      "name": "伊利股份"
+    },
+    {
       "code": "600519",
       "art_code": "AN202612111832628858",
       "title": "贵州茅台:贵州茅台2026年中期权益分派实施公告",
@@ -2541,6 +2551,26 @@
       "name": "华润三九"
     },
     {
+      "code": "600177",
+      "art_code": "AN202603201820672386",
+      "title": "雅戈尔:雅戈尔时尚股份有限公司2025年第三季度权益分派实施公告",
+      "column": "分配方案实施",
+      "notice_date": "2026-03-21",
+      "url": "https://data.eastmoney.com/notices/detail/600177/AN202603201820672386.html",
+      "source": "eastmoney_notice",
+      "name": "雅戈尔"
+    },
+    {
+      "code": "600177",
+      "art_code": "AN202603201820672383",
+      "title": "雅戈尔:浙江和义观达律师事务所关于雅戈尔时尚股份有限公司差异化分红事项的专项核查意见",
+      "column": "保荐/核查意见",
+      "notice_date": "2026-03-21",
+      "url": "https://data.eastmoney.com/notices/detail/600177/AN202603201820672383.html",
+      "source": "eastmoney_notice",
+      "name": "雅戈尔"
+    },
+    {
       "code": "000423",
       "art_code": "AN202603191820652064",
       "title": "东阿阿胶:关于2025年度利润分配预案的公告",
@@ -2629,6 +2659,16 @@
       "url": "https://data.eastmoney.com/notices/detail/600900/AN202602261820059019.html",
       "source": "eastmoney_notice",
       "name": "长江电力"
+    },
+    {
+      "code": "600177",
+      "art_code": "AN202602091819837565",
+      "title": "雅戈尔:雅戈尔时尚股份有限公司2025年第三季度利润分配方案的公告",
+      "column": "分配预案",
+      "notice_date": "2026-02-10",
+      "url": "https://data.eastmoney.com/notices/detail/600177/AN202602091819837565.html",
+      "source": "eastmoney_notice",
+      "name": "雅戈尔"
     },
     {
       "code": "600900",
@@ -2879,6 +2919,46 @@
       "url": "https://data.eastmoney.com/notices/detail/601398/AN202512081796356748.html",
       "source": "eastmoney_notice",
       "name": "工商银行"
+    },
+    {
+      "code": "600177",
+      "art_code": "AN202511271789353395",
+      "title": "雅戈尔:雅戈尔时尚股份有限公司关于调整2025年半年度利润分配现金分红总额的公告",
+      "column": "分配方案调整",
+      "notice_date": "2025-11-28",
+      "url": "https://data.eastmoney.com/notices/detail/600177/AN202511271789353395.html",
+      "source": "eastmoney_notice",
+      "name": "雅戈尔"
+    },
+    {
+      "code": "600177",
+      "art_code": "AN202511271789353394",
+      "title": "雅戈尔:雅戈尔时尚股份有限公司关于2025年半年度权益分派实施后调整回购股份价格上限的公告",
+      "column": "回购方案修订",
+      "notice_date": "2025-11-28",
+      "url": "https://data.eastmoney.com/notices/detail/600177/AN202511271789353394.html",
+      "source": "eastmoney_notice",
+      "name": "雅戈尔"
+    },
+    {
+      "code": "600177",
+      "art_code": "AN202511271789353396",
+      "title": "雅戈尔:浙江和义观达律师事务所关于雅戈尔时尚股份有限公司差异化分红事项的专项核查意见",
+      "column": "保荐/核查意见",
+      "notice_date": "2025-11-28",
+      "url": "https://data.eastmoney.com/notices/detail/600177/AN202511271789353396.html",
+      "source": "eastmoney_notice",
+      "name": "雅戈尔"
+    },
+    {
+      "code": "600177",
+      "art_code": "AN202511271789353393",
+      "title": "雅戈尔:雅戈尔时尚股份有限公司2025年半年度权益分派实施公告",
+      "column": "分配方案实施",
+      "notice_date": "2025-11-28",
+      "url": "https://data.eastmoney.com/notices/detail/600177/AN202511271789353393.html",
+      "source": "eastmoney_notice",
+      "name": "雅戈尔"
     },
     {
       "code": "601216",

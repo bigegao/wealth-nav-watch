@@ -1315,24 +1315,6 @@
       "notice_url": "https://data.eastmoney.com/notices/detail/002867/AN202607101826875087.html"
     },
     {
-      "code": "002867",
-      "name": "周大生",
-      "report_date": "2025-06-30",
-      "plan_notice_date": "2025-08-28",
-      "notice_date": "2025-11-05",
-      "record_date": "2025-11-10",
-      "ex_date": "2025-11-11",
-      "pretax_per10": 2.5,
-      "bonus_per10": null,
-      "transfer_per10": null,
-      "bonus_it_per10": null,
-      "progress": "实施分配",
-      "profile": "10派2.50元(含税,扣税后2.25元)",
-      "source": "eastmoney",
-      "notice_title": null,
-      "notice_url": null
-    },
-    {
       "code": "600729",
       "name": "重百集团",
       "report_date": "2025-12-31",

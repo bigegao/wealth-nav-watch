@@ -127,24 +127,6 @@
       "notice_url": "https://data.eastmoney.com/notices/detail/600926/AN202606081823360347.html"
     },
     {
-      "code": "600926",
-      "name": "杭州银行",
-      "report_date": "2025-06-30",
-      "plan_notice_date": "2025-10-31",
-      "notice_date": "2025-11-12",
-      "record_date": "2025-11-17",
-      "ex_date": "2025-11-18",
-      "pretax_per10": 3.8,
-      "bonus_per10": null,
-      "transfer_per10": null,
-      "bonus_it_per10": null,
-      "progress": "实施分配",
-      "profile": "10派3.80元(含税,扣税后3.42元)",
-      "source": "eastmoney",
-      "notice_title": null,
-      "notice_url": null
-    },
-    {
       "code": "600886",
       "name": "国投电力",
       "report_date": "2025-12-31",
@@ -1745,24 +1727,6 @@
       "source": "eastmoney",
       "notice_title": "美的集团:2025年度A股利润分配实施公告",
       "notice_url": "https://data.eastmoney.com/notices/detail/000333/AN202606221823745067.html"
-    },
-    {
-      "code": "000333",
-      "name": "美的集团",
-      "report_date": "2025-06-30",
-      "plan_notice_date": "2025-08-30",
-      "notice_date": "2025-11-12",
-      "record_date": "2025-11-17",
-      "ex_date": "2025-11-18",
-      "pretax_per10": 5,
-      "bonus_per10": null,
-      "transfer_per10": null,
-      "bonus_it_per10": null,
-      "progress": "实施分配",
-      "profile": "10派5.00元(含税,扣税后4.50元)",
-      "source": "eastmoney",
-      "notice_title": null,
-      "notice_url": null
     },
     {
       "code": "601318",

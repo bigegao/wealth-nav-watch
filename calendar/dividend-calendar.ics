@@ -9,25 +9,6 @@ X-WR-CALDESC:蓝筹 / 高股息股票的分红日历：股权登记日与
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:dividend-600461-2025-12-31-2026-07-02-2026-07-03@wealth-nav
-DTSTAMP:20260626T000000Z
-DTSTART;VALUE=DATE:20260702
-DTEND;VALUE=DATE:20260703
-SUMMARY:洪城环境 股权登记日
-DESCRIPTION:600461 洪城环境\n报告期 2025-12-31\n股权登记日 2026
- -07-02\n除权除息日 2026-07-03\n每 10 股派息 4.67 元（含税）\
- n方案进度：实施分配\n方案摘要：10派4.67元(含税\,扣税
- 后4.203元)\n\n公告：洪城环境:江西洪城环境股份有限公司
- 2025年年度权益分派实施公告\nhttps://data.eastmoney.com/notices/
- detail/600461/AN202606251823848689.html
-CATEGORIES:分红
-URL:https://data.eastmoney.com/notices/detail/600461/AN202606251823848689.h
- tml
-X-WEALTH-CODE:600461
-X-WEALTH-DATE-KIND:股权登记日
-X-WEALTH-PROGRESS:实施分配
-END:VEVENT
-BEGIN:VEVENT
 UID:dividend-601216-2025-12-31-2026-07-07-2026-07-08@wealth-nav
 DTSTAMP:20260701T000000Z
 DTSTART;VALUE=DATE:20260707
@@ -503,10 +484,10 @@ DTEND;VALUE=DATE:20260821
 SUMMARY:海尔智家 股权登记日
 DESCRIPTION:600690 海尔智家\n报告期 2025-12-31\n股权登记日 2026
  -08-20\n除权除息日 2026-08-21\n每 10 股派息 8.9151 元（含税
- ）\n方案进度：实施分配\n方案摘要：10派8.9151元(含税\,
- 扣税后8.0236元)\n\n公告：海尔智家:海尔智家股份有限公
- 司2025年年度A股权益分派实施公告\nhttps://data.eastmoney.com/n
- otices/detail/600690/AN202608141827989344.html
+ ）\n方案进度：实施分配\n方案摘要：10派8.9151元(含税)\n\
+ n公告：海尔智家:海尔智家股份有限公司2025年年度A股权
+ 益分派实施公告\nhttps://data.eastmoney.com/notices/detail/600690/AN
+ 202608141827989344.html
 CATEGORIES:分红
 URL:https://data.eastmoney.com/notices/detail/600690/AN202608141827989344.h
  tml
@@ -1173,38 +1154,6 @@ URL:https://data.eastmoney.com/notices/detail/601298/AN202610201830722395.h
 X-WEALTH-CODE:601298
 X-WEALTH-DATE-KIND:股权登记日
 X-WEALTH-PROGRESS:实施分配
-END:VEVENT
-BEGIN:VEVENT
-UID:notice-002142-AN202610291831173654@wealth-nav
-DTSTAMP:20261030T000000Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:宁波银行 实施公告
-DESCRIPTION:002142 宁波银行\n宁波银行:宁波银行股份有限公
- 司2026年半年度权益分派实施公告\n公告类型：分配方案
- 实施\nhttps://data.eastmoney.com/notices/detail/002142/AN202610291831173
- 654.html
-CATEGORIES:公告
-URL:https://data.eastmoney.com/notices/detail/002142/AN202610291831173654.h
- tml
-X-WEALTH-CODE:002142
-X-WEALTH-ART-CODE:AN202610291831173654
-END:VEVENT
-BEGIN:VEVENT
-UID:notice-600887-AN202610291831182300@wealth-nav
-DTSTAMP:20261030T000000Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:伊利股份 分配预案
-DESCRIPTION:600887 伊利股份\n伊利股份:内蒙古伊利实业集团
- 股份有限公司关于2026年中期利润分配预案的公告\n公告
- 类型：分配预案\nhttps://data.eastmoney.com/notices/detail/600887/AN
- 202610291831182300.html
-CATEGORIES:公告
-URL:https://data.eastmoney.com/notices/detail/600887/AN202610291831182300.h
- tml
-X-WEALTH-CODE:600887
-X-WEALTH-ART-CODE:AN202610291831182300
 END:VEVENT
 BEGIN:VEVENT
 UID:notice-601339-AN202610301831226684@wealth-nav

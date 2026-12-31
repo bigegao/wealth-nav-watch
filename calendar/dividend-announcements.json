@@ -1,6 +1,26 @@
 {
   "announcements": [
     {
+      "code": "600803",
+      "art_code": "AN202612301833387587",
+      "title": "新奥股份:新奥股份2026年半年度权益分派实施公告",
+      "column": "分配方案实施",
+      "notice_date": "2026-12-31",
+      "url": "https://data.eastmoney.com/notices/detail/600803/AN202612301833387587.html",
+      "source": "eastmoney_notice",
+      "name": "新奥股份"
+    },
+    {
+      "code": "600803",
+      "art_code": "AN202612301833387588",
+      "title": "新奥股份:北京国枫律师事务所关于新奥天然气股份有限公司差异化分红事项的专项核查意见",
+      "column": "保荐/核查意见",
+      "notice_date": "2026-12-31",
+      "url": "https://data.eastmoney.com/notices/detail/600803/AN202612301833387588.html",
+      "source": "eastmoney_notice",
+      "name": "新奥股份"
+    },
+    {
       "code": "600036",
       "art_code": "AN202612281833227082",
       "title": "招商银行:招商银行股份有限公司2026年半年度A股分红派息实施公告",
